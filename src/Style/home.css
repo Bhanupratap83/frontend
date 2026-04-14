@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    height: 100vh;
+  }
+  
+  .left-menu {
+    width: 20%;
+    background-color: #f0f0f0;
+    padding: 20px;
+  }
+  
+  .menu-item {
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  
+  .right-content {
+    flex: 1;
+    padding: 20px;
+  }
+  
